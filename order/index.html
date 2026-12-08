@@ -146,7 +146,10 @@ const W=['تونس','أريانة','بن عروس','منوبة','نابل','زغ
 const wl=document.getElementById('wl');W.forEach(w=>wl.add(new Option(w,w)));
 const SRC=(new URLSearchParams(location.search).get('s')||'direct').slice(0,40);
 let cur={};
+// روابط منتوجات Converty: كي يجيو، نحطّوهم هنا والزر يمشي لكونفرتي. فارغ = فورمة Jotform الاحتياطية
+const CV={'دفتر 21 يوم':'','دفتر 90 يوم':'','VAYNORA Compression':''};
 document.querySelectorAll('.btn[data-p]').forEach(b=>b.onclick=()=>{
+ if(CV[b.dataset.p]){location.href=CV[b.dataset.p]+(CV[b.dataset.p].includes('?')?'&':'?')+'utm_source='+encodeURIComponent(SRC);return}
  cur={p:b.dataset.p,price:b.dataset.price,size:!!b.dataset.size,pre:!!b.dataset.pre};
  document.getElementById('ft').textContent=cur.p;
  document.getElementById('fs').textContent=cur.pre?'حجز مسبق بالعربون':(cur.price?cur.price+' د.ت + التوصيل، تخلّص كي تستلم':'تخلّص كي تستلم');
