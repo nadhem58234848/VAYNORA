@@ -1,0 +1,234 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ناظم · حرب النفس · المتابعة</title>
+<meta name="theme-color" content="#0D0D0D">
+<link rel="preload" as="image" href="../hero.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0D0D0D;--s:#C81E1E;--c:#8E1D20;--b:#F4F1EC;--g:#9a9590;--line:#222}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
+body{margin:0;background:var(--n);color:var(--b);font-family:Cairo,system-ui,sans-serif;line-height:1.7}
+.w{max-width:480px;margin:auto;padding:0 20px}
+.r{color:var(--s)}.g{color:var(--g)}
+/* strip */
+.strip{background:var(--s);color:#fff;font-weight:700;font-size:13px;text-align:center;padding:7px 10px}
+/* hero */
+.hero{min-height:92svh;background:linear-gradient(180deg,rgba(13,13,13,.15) 0%,rgba(13,13,13,0) 40%,rgba(13,13,13,.2) 75%,var(--n) 100%),url(../hero.jpg) center bottom/cover no-repeat;display:flex;flex-direction:column;padding:40px 0 34px}
+.hero .w{display:flex;flex-direction:column;flex:1;width:100%}
+.eye{font-weight:700;font-size:14px;color:var(--g);letter-spacing:.5px}
+h1{font-weight:900;font-size:44px;line-height:1.2;margin:10px 0 14px}
+.lead{font-size:18px;font-weight:500;color:#d8d3cc;margin:0}
+.lead b{color:var(--b)}
+.hero .cta{margin-top:auto}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:16px;padding:16px;background:var(--s);color:#fff;font:900 18px Cairo,sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 10px 30px -10px rgba(200,30,30,.7);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.dark{background:#1d1d1d;box-shadow:none}
+.btn.wine{background:var(--c);box-shadow:none}
+.sub-cta{display:block;text-align:center;margin-top:10px;font-size:13px;color:var(--g);font-weight:700}
+.chips{display:flex;gap:8px;margin-top:14px}
+.chips div{flex:1;background:rgba(20,20,20,.75);backdrop-filter:blur(6px);border:1px solid #2a2a2a;border-radius:14px;padding:8px;text-align:center;font-size:12px;font-weight:700;color:var(--g)}
+.chips b{display:block;font-size:18px;color:var(--b);font-weight:900}
+/* sections */
+section{padding:46px 0 0}
+.k{font-size:13px;font-weight:900;color:var(--s);letter-spacing:.5px;margin-bottom:4px}
+h2{font-weight:900;font-size:30px;line-height:1.3;margin:0 0 16px}
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding:12px 44px 12px 14px;margin-bottom:8px;background:#141414;border-radius:14px;font-weight:700;font-size:16px}
+.list li:before{content:"✕";position:absolute;right:14px;top:12px;width:22px;height:22px;border-radius:50%;background:#2a0d0d;color:var(--s);font-size:12px;display:grid;place-items:center;font-weight:900}
+.punch{margin-top:16px;font-size:20px;font-weight:900;line-height:1.5}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ba div{border-radius:18px;padding:16px;background:#141414;border:1px solid var(--line)}
+.ba div.now{border-color:var(--s);background:linear-gradient(160deg,#2a0d0d,#141414 70%)}
+.ba b{display:block;font-size:14px;font-weight:900;color:var(--g);margin-bottom:6px}.ba .now b{color:var(--s)}
+.ba p{margin:0;font-size:15px;font-weight:700;line-height:1.75}
+.small{font-size:15px;color:var(--g);font-weight:500;margin-top:12px}
+/* timeline */
+.tl{position:relative;padding-right:26px}
+.tl:before{content:"";position:absolute;right:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--s),#2a2a2a)}
+.st{position:relative;margin-bottom:14px;background:#141414;border-radius:18px;padding:16px}
+.st:before{content:"";position:absolute;right:-24px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--n);border:3px solid var(--s)}
+.st small{font-weight:900;color:var(--s);font-size:12px}
+.st h3{margin:0 0 6px;font-size:19px;font-weight:900}
+.st p{margin:0;font-size:14.5px;color:#cfcac3;font-weight:500}
+.day{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.day div{background:#141414;border-radius:16px;padding:14px 8px;text-align:center;font-size:13px;font-weight:700;color:#cfcac3}
+.day i{display:block;font-style:normal;font-size:24px;margin-bottom:4px}
+.win{margin-top:10px;border:1px solid var(--s);border-radius:16px;padding:14px 16px;font-weight:700;font-size:15px}
+.win b{color:var(--s)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fr div{background:#141414;border-radius:16px;padding:14px}
+.fr b{display:block;font-weight:900;font-size:17px}.fr span{color:var(--s);margin-left:6px}
+.fr p{margin:2px 0 0;font-size:13px;color:var(--g);font-weight:700;line-height:1.6}
+.hadith{font-size:13px;color:var(--g);text-align:center;margin:12px 0 0}
+/* offers */
+.card{background:#141414;border:1px solid var(--line);border-radius:22px;padding:22px 18px;margin-bottom:14px}
+.card.hot{border:2px solid var(--s);background:linear-gradient(170deg,#220b0b,#141414 55%);position:relative}
+.tag{display:inline-block;background:var(--s);color:#fff;font-size:12px;font-weight:900;padding:3px 12px;border-radius:20px}
+.card h3{margin:8px 0 0;font-size:23px;font-weight:900}
+.price{display:flex;align-items:baseline;gap:8px;margin:4px 0 2px}.price b{font-size:44px;font-weight:900;color:var(--s);line-height:1.1}.price span{color:var(--g);font-weight:700;font-size:14px}
+.per{font-size:13px;font-weight:700;color:var(--g);margin-bottom:12px}
+.lock{font-size:13px;font-weight:700;color:var(--g);background:#0d0d0d;border-radius:10px;padding:8px 10px;margin:8px 0 12px}
+.ok{list-style:none;padding:0;margin:0 0 16px}
+.ok li{position:relative;padding-right:28px;margin-bottom:8px;font-weight:700;font-size:15px}
+.ok li:before{content:"✓";position:absolute;right:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--s);color:#fff;font-size:12px;display:grid;place-items:center}
+.card:not(.hot) .ok li:before{background:#2a2a2a}
+.ig{display:block;width:100%;text-align:center;margin-top:10px;color:var(--g);font:700 13px Cairo,sans-serif;background:none;border:0;cursor:pointer;text-decoration:underline}
+.trust{display:grid;gap:8px;margin-bottom:14px}
+.trust>div{display:flex;gap:12px;align-items:flex-start;background:#141414;border-radius:16px;padding:14px}
+.trust i{font-style:normal;font-size:22px;line-height:1.2}
+.trust b{display:block;font-weight:900;font-size:15px}.trust p{margin:0;font-size:13.5px;color:#cfcac3;font-weight:500}
+.free{border:1px dashed #3a3a3a;border-radius:18px;padding:16px;margin-bottom:14px}
+.free b{font-weight:900}.free p{margin:4px 0 8px;font-size:14px;color:#cfcac3;font-weight:500}
+.free a{color:var(--s);font-weight:900;text-decoration:none}
+/* faq */
+details{background:#141414;border-radius:16px;margin-bottom:8px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:15px 16px;font-weight:900;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--s);font-size:22px;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:0;padding:0 16px 16px;color:#cfcac3;font-weight:500;font-size:14.5px}
+.final{text-align:center;padding:50px 0 30px}
+.final h2{font-size:28px}
+footer{text-align:center;color:#555;font-size:13px;font-weight:700;padding:10px 0 120px}
+/* sticky */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(13,13,13,.92);backdrop-filter:blur(10px);border-top:1px solid #222;padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s}
+.bar.on{transform:none}
+.bar .w{display:flex;align-items:center;gap:12px;padding:0}
+.bar .t{flex:1;font-size:13px;font-weight:700;color:var(--g);line-height:1.4}.bar .t b{display:block;color:var(--b);font-size:15px}
+.bar .btn{width:auto;padding:12px 22px;font-size:16px}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--b);color:#000;padding:10px 18px;border-radius:12px;font-weight:900;display:none;z-index:10}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+
+<div class="strip">ضمان: التزمت وما نفعتكش؟ ترجعلك فلوسك كاملة</div>
+
+<header class="hero"><div class="w">
+<div class="eye">ناظم · حرب النفس</div>
+<h1>تحب تبني <span class="r">انضباطك</span> وتطوّر ذاتك؟</h1>
+<p class="lead">21 يوم معايا <b>واحد لواحد</b>: نفس الترتيب اللي بدّلني، من الفجر للتمرين للتلفون. <b>79 د</b>.</p>
+<div class="cta">
+<a class="btn" href="#offer">نشوف البرنامج ↓</a>
+<div class="chips"><div><b dir="ltr">+2000</b>دخلو التحدي</div><div><b dir="ltr">+27K</b>يتابعو الطريق</div><div><b>5</b>بلايص برك</div></div>
+</div>
+</div></header>
+
+<main class="w">
+
+<section class="rv"><div class="k">الوجيعة</div>
+<h2>علاش أغلب الناس <span class="r">يطيحو</span>؟</h2>
+<ul class="list"><li>«غدوة نبدا»... وغدوة ما تجيش</li><li>حماس 3 أيام، وبعدها يطيح</li><li>يطيح نهار، يقول «خسرت» ويسلّم</li><li>يكمّل، أما السلسلة مقطّعة وما يحسّش بتقدّم</li></ul>
+<div class="punch">المشكلة موش فيك. المشكلة أنك تحارب <span class="r">وحدك</span> و<span class="r">بلا طريق</span>.</div>
+</section>
+
+<section class="rv"><div class="k">علاش أنا</div>
+<h2>كنت <span class="r">في بلاصتك</span>، وأسوأ</h2>
+<div class="ba"><div><b>قبل</b><p>مفلس، مدمن، تارك للصلاة، نحيف وضعيف.</p></div><div class="now"><b>توّا</b><p>بطّلت الإدمان، نفيق للقيام قبل الفجر، نحفظ القرآن، نتدرّب MMA، نبني في مشاريعي، ومحتوايا يوصل لملايين المشاهدات.</p></div></div>
+<p class="small">ما نبيعلكش كلام قريتو. نعطيك الترتيب اللي مشيت بيه أنا، بالطيحات اللي طحتها.</p>
+</section>
+
+<section class="rv"><div class="k">الطريق</div>
+<h2>ابنِ روحك <span class="r">كيما بنيت روحي</span></h2>
+<div class="tl">
+<div class="st"><small>الجمعة 1 · الروح</small><h3>تفيق للفجر</h3><p>خطة رقاد وفجر على قدّك (التلفون، المنبّه، أول 10 دقائق) وورد قرآن صغير ما تنجمش تفشل فيه.</p></div>
+<div class="st"><small>الجمعة 2 · الجسد</small><h3>عادات تمشي بلا حماس</h3><p>تمرين الصباح، الماكلة، الدوش البارد. كل عادة عندها نسخة «كاملة» ونسخة «على الأقل» للنهارات الصعيبة.</p></div>
+<div class="st"><small>الجمعة 3 · العقل</small><h3>ما ترجعش للصفر</h3><p>قاعدة «ما تفلتش نهارين»، قاعدة الـ10 دقائق، وشنوة تعمل في أول ساعة بعد ما تطيح.</p></div>
+</div>
+</section>
+
+<section class="rv"><div class="k">كل نهار</div>
+<h2>شنوة تاخو <span class="r">بالضبط</span></h2>
+<div class="day"><div><i>🎧</i>درس أوديو مني 3 دقائق</div><div><i>🎯</i>مهمة وحدة واضحة</div><div><i>🌙</i>تقرير الليل ونردّ عليك</div></div>
+<div class="win"><b>من الليلة الأولى:</b> تاخو خطة الرقاد والفجر متاعك وتجرّبها من غدوة الصباح.</div>
+<p class="small">ما نوعدكش بمعجزة في 21 يوم. نوعدك تبدا الطريق اللي بديتو، وما تمشيهش وحدك.</p>
+</section>
+
+<section class="rv"><div class="k">الصورة الكاملة</div>
+<h2>حرب النفس على <span class="r">4 جبهات</span></h2>
+<div class="fr">
+<div><b><span>١</span>الروح</b><p>تهجد، فجر، قرآن، ذكر</p></div>
+<div><b><span>٢</span>الجسد</b><p>تمرين، دوش بارد، ماكلة نظيفة</p></div>
+<div><b><span>٣</span>العقل</b><p>علم، قراية، تركيز</p></div>
+<div><b><span>٤</span>المال</b><p>خدمة، مشاريع، انضباط</p></div>
+</div>
+<p class="hadith">«المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف، وفي كلٍّ خير» · رواه مسلم</p>
+</section>
+
+<section id="offer" class="rv"><div class="k">العرض</div>
+<h2>اختار <span class="r">بدايتك</span></h2>
+
+<div class="card hot" id="main"><span class="tag">الأنسب للبداية · 5 بلايص برك</span>
+<h3>البرنامج الشخصي معايا</h3>
+<div class="price"><b>79</b><span>دينار · 21 يوم</span></div>
+<div class="per">أقل من 4 د في النهار · للإخوة فقط · الخلاص قبل البداية</div>
+<ul class="ok"><li>النهار الأول: مكالمة ونبنيو خطة نوم وفجر على قدّك</li><li>كل صباح: مهمة النهار مني</li><li>كل ليلة: تقريرك، ونردّ عليك أنا بملاحظة وتوجيه</li><li>مكالمة نهار 10 ومكالمة نهار 21</li><li>هدية: كتاب «معركة الخلوات» PDF + شهادة إتمام</li><li>اللي يكمّل 21/21: تعليم صناعة المحتوى بطريقة VAYNORA</li></ul>
+<button class="btn" data-o="personal" data-m="السلام عليكم ناظم، عندي سؤال على المتابعة الشخصية 21 يوم">نحجز بلاصتي على واتساب</button>
+<span class="sub-cta">الميساج حاضر، <b style="color:var(--b)">اضغط «إرسال» برك</b> · تسأل وما تلتزم بشي حتى تقرر</span>
+<button class="ig" data-o="personal" data-m="السلام عليكم ناظم، عندي سؤال على المتابعة الشخصية 21 يوم">نحب نبعث في الإنستا</button>
+</div>
+
+<div class="trust">
+<div><i>🛡️</i><div><b>ضمان استرجاع الفلوس</b><p>تبعث تقريرك كل ليلة وما نفعتكش؟ نرجّعلك فلوسك كاملة.</p></div></div>
+<div><i>🤝</i><div><b>نجاوبك أنا بنفسي</b><p>موش روبو وموش فريق. ناظم يقرا ويردّ.</p></div></div>
+</div>
+
+<div class="free"><b>ما عندكش 79 د توّا؟</b><p>ابدأ بالتحدي المجاني في قروب التلغرام. اللي يعمل 15 نهار ولا أكثر يتحلّلو نظام 90 يوم.</p><a href="https://t.me/+aVEyuY-V7iBhYmVk">ندخل للتحدي المجاني ←</a></div>
+
+<div class="card"><span class="tag" style="background:#2a2a2a">المستوى الثاني</span>
+<h3>نظام 90 يوم</h3>
+<div class="price"><b>149</b><span>دينار · ولا 3 دفعات (50 + 50 + 49)</span></div>
+<div class="lock">🔒 للي كمّل الـ21 يوم معايا، ولا عمل 15 نهار ولا أكثر من التحدي المجاني</div>
+<ul class="ok"><li>الجبهات الأربعة: الروح، الجسد، العقل، المال</li><li>نفس الروتين اللي نعيش بيه</li><li>متابعة 3 شهور · 5 بلايص في كل دفعة</li><li>نفس الضمان</li></ul>
+<button class="btn dark" data-o="90" data-m="السلام عليكم ناظم، عملت التحدي (ولا الـ21 يوم) وعندي سؤال على نظام 90 يوم">عملت التحدي، نحب ندخل</button>
+<button class="ig" data-o="90" data-m="السلام عليكم ناظم، عملت التحدي (ولا الـ21 يوم) وعندي سؤال على نظام 90 يوم">نحب نبعث في الإنستا</button>
+</div>
+
+<div class="card" style="border-color:#3a1414"><span class="tag" style="background:var(--c)">يبدّل الحياة</span>
+<h3>نظام 6 شهور</h3>
+<div class="price"><b>490</b><span>دينار</span></div>
+<div class="lock">🔒 مغلق: كان للي كمّل نظام 90 يوم</div>
+<ul class="ok"><li>نخدمو مع بعضنا على تبطيل الإدمان</li><li>تغيير جذري في أسلوب الحياة والعقلية</li><li>الدين: تبني علاقتك مع ربي</li><li>بناء مشروعك وتعليم صناعة المحتوى</li><li>متابعة شخصية معايا · بلايص قليلة برشا</li></ul>
+<button class="btn wine" data-o="6m" data-m="السلام عليكم، كمّلت نظام 90 يوم ونحب نظام 6 شهور">كمّلت الـ90 يوم، نحب ندخل</button>
+</div>
+</section>
+
+<section class="rv"><div class="k">أسئلة</div>
+<h2>اللي <span class="r">يدور في راسك</span></h2>
+<details><summary>ما عنديش وقت</summary><p>درس 3 دقائق، مهمة وحدة، وتقرير الليل في دقيقتين. كل عادة عندها نسخة «على الأقل» للنهارات المشغولة.</p></details>
+<details><summary>جرّبت قبل وطحت</summary><p>البرنامج مبني على الطيحة: الجمعة 3 كاملة على كيفاش ما ترجعش للصفر. الطيحة ماهيش النهاية، النهاية هي كي تسلّم.</p></details>
+<details><summary>كيفاش نخلّص؟</summary><p>تبعثلي ميساج ونتفاهمو على الطريقة اللي تساعدك. الخلاص قبل البداية، والضمان يحميك.</p></details>
+<details><summary>شنوة الفرق بين المجاني والشخصي؟</summary><p>المجاني: مهام للكل في القروب. الشخصي: الخطة تتبنى على قدّك، ونقرا تقريرك ونردّ عليك أنا كل ليلة.</p></details>
+<details><summary>وكان أنا أخت؟</summary><p>الأخوات تتابعهم الأخت هديل. ابعثي ميساج ونوجّهوك ليها.</p></details>
+</section>
+
+<section class="final rv">
+<h2>النفس ما تستنّاش.<br><span class="r">وإنت زادة ما تستنّاش.</span></h2>
+<a class="btn" href="#main">نبدا الـ21 يوم معاك</a>
+</section>
+<footer>حرب النفس · اصنع من الألم قوة</footer>
+</main>
+
+<div class="bar" id="bar"><div class="w"><div class="t"><b>شخصي 21 يوم · 79 د</b>5 بلايص · ضمان استرجاع</div><button class="btn" data-o="personal-bar" data-m="السلام عليكم ناظم، عندي سؤال على المتابعة الشخصية 21 يوم">نحجز</button></div></div>
+<div class="toast" id="t">تنسخ الميساج ✓ الصقو في الإنستا</div>
+<script>
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSdyvgA839EsPHlgy6pyZMMwuSgvQf4a1MagdlA3QyCmFQA_jw/formResponse',FE='entry.1472783396';
+const PREVIEW=/\/v\d+\//.test(location.pathname);
+let SID='';try{SID=sessionStorage.getItem('m_sid')||'';if(!SID){SID=Math.random().toString(36).slice(2,10);sessionStorage.setItem('m_sid',SID)}}catch(e){SID=Math.random().toString(36).slice(2,10)}
+const SRC=(new URLSearchParams(location.search).get('s')||(document.referrer?(new URL(document.referrer).hostname):'direct')).slice(0,40);
+function track(a,o,ch){if(PREVIEW)return;try{const fd=new FormData();fd.append(FE,JSON.stringify({event:'offer',a:a,o:o||'',ch:ch||'',sid:SID,src:SRC}));
+ if(!(navigator.sendBeacon&&navigator.sendBeacon(FORM,fd)))fetch(FORM,{method:'POST',mode:'no-cors',body:fd})}catch(e){}}
+track('view');
+let sc=false;addEventListener('scroll',()=>{if(!sc&&scrollY>innerHeight*1.2){sc=true;track('scroll')}},{passive:true});
+document.querySelectorAll('button.btn').forEach(b=>b.onclick=()=>{track('click',b.dataset.o,'wa');setTimeout(()=>{location.href='https://wa.me/21658886475?text='+encodeURIComponent(b.dataset.m)},200)});
+document.querySelectorAll('.ig').forEach(b=>b.onclick=async()=>{track('click',b.dataset.o,'ig');try{await navigator.clipboard.writeText(b.dataset.m)}catch(e){}
+const t=document.getElementById('t');t.style.display='block';setTimeout(()=>{location.href='https://ig.me/m/nadhem_elaashek'},900)});
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// sticky bar: after hero, hidden while main offer card is visible
+const bar=document.getElementById('bar'),hero=document.querySelector('.hero'),main=document.getElementById('main');let pastHero=false,mainVis=false;
+const upd=()=>bar.classList.toggle('on',pastHero&&!mainVis);
+new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd()}).observe(hero);
+new IntersectionObserver(([e])=>{mainVis=e.isIntersecting;upd()}).observe(main);
+</script></body></html>
